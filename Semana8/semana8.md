@@ -134,7 +134,25 @@ Ejemplo de carpeta compartida en `smb.conf`:
 | Se puede ver la carpeta pero no guardar archivos | Poner `read only = no` y revisar los permisos de la carpeta en Linux. |
 
 ## 8. Mi aporte personal
-[Escribe aquí con tus palabras qué parte investigaste tú y qué aprendiste. Ejemplo: "Yo investigué la parte de ... y aprendí que ..."]
+**Alexander Ruilova**
+
+Yo me encargué de la parte del **servidor de base de datos con MariaDB** y de armar la presentación del grupo.
+
+**Qué investigué:**
+- Qué es un servidor de base de datos y cómo un cliente se conecta a él por el puerto 3306.
+- La diferencia entre MariaDB y MySQL. Me sorprendió que son casi lo mismo y que MariaDB salió de MySQL.
+- Los pasos para instalarlo y asegurarlo con `mysql_secure_installation`.
+- Cómo crear una base de datos, un usuario y darle permisos con `GRANT`.
+- Cómo hacer un respaldo con `mysqldump` y cómo restaurarlo.
+
+**Qué aprendí:**
+- Que instalar el servidor no es suficiente: recién instalado no es seguro y hay que configurarlo.
+- Que no se debe usar root para todo. Es mejor que cada usuario tenga solo los permisos que necesita, como darle la llave de una sola oficina y no de todo el edificio.
+- Que crear un usuario no le da permisos automáticamente; hace falta el `GRANT`.
+- Que los respaldos son muy importantes, porque si se daña algo sin copia se pierde todo.
+- Que lo que vimos en Gestión de Bases de Datos (`CREATE`, `SELECT`, `INSERT`) es lo mismo que se usa en un servidor real.
+
+**Lo que más me costó:** entender el acceso remoto, porque hay que cambiar `bind-address`, crear el usuario con `%` y abrir el puerto en el firewall, y si falta uno de los tres no funciona.
 
 ## 9. Conclusiones
 - Un servidor de base de datos guarda la información ordenada y los clientes la piden con SQL por el puerto 3306.
